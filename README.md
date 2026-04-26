@@ -1,0 +1,1 @@
+# DynamoDB-Integration-with-Next.js-App-
